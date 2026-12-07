@@ -37,7 +37,7 @@ I am a final year Ph.D student in the [Statistics and Data Science Department at
 5. **Graph fission and cross-validation**  
    <strong><u>James Leiner</u></strong> and Aaditya Ramdas.  
    <em>In Proceedings of the 27th International Conference on Artificial Intelligence and Statistics (AISTATS)</em>, 2024.  
-   [proc](https://proceedings.mlr.press/v238/leiner24a/) [arxiv](https://arxiv.org/abs/2401.15063) [poster](https://jamesleiner.github.io/files/Graph%20Fission/poster.pdf)
+   [proc](https://proceedings.mlr.press/v238/leiner24a.html) [arxiv](https://arxiv.org/abs/2401.15063) [poster](https://jamesleiner.github.io/files/Graph%20Fission/poster.pdf)
 6. **Data fission: splitting a single data point**  
    <strong><u>James Leiner</u></strong>, Boyan Duan, Larry Wasserman, and Aaditya Ramdas.  
    <em>Journal of the American Statistical Association</em>, 2023. <strong>(Discussion Paper)</strong>  
