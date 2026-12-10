@@ -19,11 +19,11 @@ I am a final year Ph.D student in the [Statistics and Data Science Department at
 
 # Publications
 1. **Adaptive inference for functionals of M-estimands** \
-  <strong><u>James Leiner</u></strong>, Aurélien Bibault, Nathan Kallus, Aaditya Ramdas, and Koulik Khamaru. \
-  <em>Fourtieth Conference on Neural Information Processing Systems (NeurIPS)</em>, 2026. \
+  <strong><u>James Leiner</u></strong>, Aurélien Bibaut, Nathan Kallus, Aaditya Ramdas, and Koulik Khamaru. \
+  <em>Fortieth Conference on Neural Information Processing Systems (NeurIPS)</em>, 2026. \
   [proc](https://openreview.net/forum?id=Xpq9yAhis0) [arxiv](https://arxiv.org/abs/2609.39274) [poster](https://jamesleiner.github.io/files/Functionals_M_Estimands/poster.pdf)
 2. **Adaptive off-policy inference for M-estimators under model misspecification**  
-  <strong><u>James Leiner</u></strong>, Robin Dunn, and Aaditya Ramdas, 2025.  
+  <strong><u>James Leiner</u></strong>, Robin Dunn, and Aaditya Ramdas.\
     <em>Transactions on Machine Learning Research (TMLR)</em>, 2026. \
   [proc](https://openreview.net/forum?id=eSroiYLFC8&noteId=pp0JvBAOOM) [arxiv](https://arxiv.org/abs/2509.14218) [slides](https://jamesleiner.github.io/files/Adaptive/presentation.pdf) 
 3. **Scalable causal structure learning via amortized conditional independence testing** \
